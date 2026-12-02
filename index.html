@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>나라를 되찾기 위해 — 독립운동가 탐방</title>
+<meta name="description" content="일제의 침략에 맞서 나라를 되찾기 위해 노력한 독립운동가들을 만나 보는 5학년 사회 조사 사이트">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=East+Sea+Dokdo&family=Nanum+Brush+Script&family=Noto+Sans+KR:wght@400;500;700&family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="kicker">5학년 사회 · 3. 식민 통치와 저항, 전쟁이 바꾼 사회와 생활</p>
+    <h1 class="brush">나라를 되찾기 위해</h1>
+    <p class="sub brush-sub">독립운동가 탐방</p>
+    <p class="lead">빼앗긴 나라를 되찾기 위해 목숨과 삶을 바친 분들을 만나 봅시다.<br>얼굴이나 이름을 누르면 자세한 이야기를 볼 수 있어요.</p>
+    <a class="btn-seal" href="#heroes">탐방 떠나기</a>
+  </div>
+  <div class="hero-seal" aria-hidden="true">光復</div>
+</header>
+
+<nav class="topnav">
+  <a href="#heroes">인물 탐방</a>
+  <a href="#timeline">연표</a>
+  <a href="#guide">조사 보고서 쓰는 법</a>
+</nav>
+
+<main>
+  <section id="heroes" class="section">
+    <h2 class="brush h2">인물 탐방</h2>
+    <p class="section-desc">모두 <strong id="count"></strong>분을 소개합니다. <span class="badge sample-b">예시</span> 표시는 평가 예시 답안에 나온 분들이에요.</p>
+    <div class="filters" id="filters" role="group" aria-label="분류 필터"></div>
+    <p class="hint" id="hint"></p>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="timeline" class="section alt">
+    <h2 class="brush h2">독립운동 연표</h2>
+    <p class="section-desc">인물들의 활동을 시간 순서대로 살펴봐요.</p>
+    <ol class="timeline">
+      <li><span class="yr">1905</span><p><b>을사늑약</b> 일제가 외교권을 빼앗음 → 을사의병(신돌석 등)</p></li>
+      <li><span class="yr">1907</span><p><b>헤이그 특사 파견</b>(이준) · 신민회 조직(안창호, 이회영)</p></li>
+      <li><span class="yr">1909</span><p><b>안중근</b>, 하얼빈역에서 이토 히로부미 처단</p></li>
+      <li><span class="yr">1910</span><p>국권 피탈 → 이회영 형제 만주 이주, 독립군 기지 건설</p></li>
+      <li><span class="yr">1919</span><p><b>3·1운동</b>(유관순) · 대한민국 임시정부 수립(김구)</p></li>
+      <li><span class="yr">1920</span><p><b>봉오동 전투</b>(홍범도) · <b>청산리 대첩</b>(김좌진, 홍범도)</p></li>
+      <li><span class="yr">1931~32</span><p>한인애국단: <b>이봉창</b> 도쿄 의거, <b>윤봉길</b> 훙커우 공원 의거</p></li>
+      <li><span class="yr">1940</span><p>한국광복군 창설(김구)</p></li>
+      <li><span class="yr">1945</span><p>광복 — 윤동주는 광복을 반년 앞두고 옥중에서 숨짐</p></li>
+    </ol>
+  </section>
+
+  <section id="guide" class="section">
+    <h2 class="brush h2">조사 보고서 쓰는 법</h2>
+    <p class="section-desc">평가 기준을 바탕으로 정리했어요. 최대 5명까지 조사할 수 있습니다.</p>
+    <div class="guide-cards">
+      <div class="gcard"><span class="num">1</span><h3>인물 고르기</h3><p>일제의 침략에 맞서 나라를 되찾으려 노력한 인물을 골라요. 이름을 정확히 쓰는 것이 첫걸음!</p></div>
+      <div class="gcard"><span class="num">2</span><h3>노력을 구체적으로</h3><p>언제, 어디서, 무엇을 했는지 사건과 함께 써요. “훌륭한 분이다”보다 “무엇을 했는지”가 중요해요.</p></div>
+      <div class="gcard"><span class="num">3</span><h3>배울 점과 느낀 점</h3><p>고마운 마음과 내가 본받고 싶은 점을 내 말로 구체적으로 적어 봐요.</p></div>
+    </div>
+    <div class="sample-box">
+      <h3>이렇게 써 볼 수 있어요 (예)</h3>
+      <p><b>안중근</b> — 교육·계몽 운동과 의병 활동을 하고, 1909년 하얼빈역에서 이토 히로부미를 처단했다. 뤼순 감옥에서 32세로 순국했다.</p>
+      <p class="muted">※ 위 예시는 참고용입니다. 조사한 내용은 반드시 내 말로 다시 정리해서 쓰세요.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p class="brush foot-t">잊지 않겠습니다</p>
+  <p>5학년 사회 수행평가 조사 자료 · 인물 사진은 위키미디어 공용 등 공개 자료를 사용했습니다.</p>
+</footer>
+
+<!-- 상세 모달 -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-bg" data-close></div>
+  <article class="modal-card" role="dialog" aria-modal="true" aria-labelledby="m-name">
+    <button class="m-close" data-close aria-label="닫기">×</button>
+    <div class="m-top">
+      <div class="m-photo"><img id="m-img" alt=""><small id="m-credit"></small></div>
+      <div class="m-head">
+        <span class="tag" id="m-cat"></span>
+        <h2 id="m-name" class="brush"></h2>
+        <p class="m-hanja" id="m-hanja"></p>
+        <p class="m-title" id="m-title"></p>
+      </div>
+    </div>
+    <div class="m-body">
+      <h3>한 줄 소개</h3><p id="m-summary"></p>
+      <h3>나라를 되찾기 위한 노력</h3><ul id="m-efforts"></ul>
+      <h3>관련 사건</h3><p id="m-events"></p>
+      <h3>역사적 의의</h3><p id="m-meaning"></p>
+      <h3>더 알아보기</h3><p id="m-place"></p>
+    </div>
+    <div class="m-nav">
+      <button id="m-prev" type="button">◀ 이전 인물</button>
+      <button id="m-next" type="button">다음 인물 ▶</button>
+    </div>
+  </article>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
