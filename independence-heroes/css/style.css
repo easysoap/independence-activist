@@ -1,0 +1,208 @@
+:root{
+  --paper:#f3ead6; --paper2:#eadcbc; --ink:#2a211a; --ink2:#5a4a3a;
+  --red:#9b2d20; --red2:#7a1f15; --gold:#b58a3c; --line:#cdb88f;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.75;font-size:17px;
+  background-image:radial-gradient(rgba(120,90,40,.07) 1px,transparent 1px);background-size:6px 6px}
+body.lock{overflow:hidden}
+
+/* 붓글씨 계열: 메인 제목·인물 이름 */
+.brush{font-family:"East Sea Dokdo","Nanum Brush Script","Gowun Batang",serif;font-weight:400;letter-spacing:.02em}
+
+/* ── 히어로 ── */
+.hero{position:relative;overflow:hidden;text-align:center;color:#f6ecd4;padding:84px 20px 96px;
+  background:
+   linear-gradient(rgba(25,16,10,.72),rgba(25,16,10,.82)),
+   repeating-linear-gradient(90deg,#3a2a1d 0 3px,#33251a 3px 7px);
+  border-bottom:6px double var(--gold)}
+.hero-inner{position:relative;z-index:1;max-width:760px;margin:0 auto}
+.kicker{font-size:.9rem;letter-spacing:.08em;color:#d9c79b;margin:0 0 6px}
+.hero h1{font-size:clamp(3.4rem,13vw,7rem);line-height:1.05;margin:.1em 0;color:#fff4d6;text-shadow:0 4px 0 rgba(0,0,0,.35)}
+.brush-sub{font-family:"East Sea Dokdo","Nanum Brush Script",serif;font-size:clamp(1.8rem,6vw,3rem);margin:0 0 .5em;color:var(--gold)}
+.lead{font-family:"Gowun Batang",serif;font-size:1.1rem;color:#efe3c6}
+.btn-seal{display:inline-block;margin-top:18px;padding:12px 30px;background:var(--red);color:#fff4d6;
+  text-decoration:none;font-family:"Gowun Batang",serif;font-weight:700;border:2px solid #d9b46a;border-radius:4px;
+  box-shadow:0 4px 0 var(--red2);transition:transform .15s}
+.btn-seal:hover{transform:translateY(-2px)}
+.hero-seal{position:absolute;right:4%;top:14%;font-family:"Gowun Batang",serif;font-weight:700;font-size:2.6rem;
+  writing-mode:vertical-rl;color:rgba(155,45,32,.55);border:4px solid rgba(155,45,32,.5);padding:10px 8px;
+  transform:rotate(6deg);letter-spacing:.2em}
+@media(max-width:700px){.hero-seal{display:none}}
+
+/* ── 내비 ── */
+.topnav{position:sticky;top:0;z-index:20;display:flex;gap:6px;justify-content:center;flex-wrap:wrap;
+  background:var(--paper2);border-bottom:1px solid var(--line);padding:8px}
+.topnav a{color:var(--ink);text-decoration:none;padding:4px 14px;font-weight:500;border-radius:20px}
+.topnav a:hover{background:var(--red);color:#fff}
+
+/* ── 섹션 ── */
+.section{max-width:1100px;margin:0 auto;padding:56px 20px}
+.section.alt{max-width:none;background:var(--paper2);border-block:1px solid var(--line)}
+.section.alt>*{max-width:860px;margin-inline:auto}
+.h2{font-size:clamp(2.4rem,7vw,3.6rem);margin:0 0 .1em;color:var(--red2);
+  border-bottom:3px double var(--gold);display:inline-block;padding-right:.6em}
+.section-desc{color:var(--ink2);margin:.4em 0 1.2em}
+
+/* ── 필터 ── */
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;font-size:.9rem;padding:5px 14px;border:1px solid var(--line);background:#fffaf0;color:var(--ink);
+  border-radius:20px;cursor:pointer}
+.chip.on,.chip:hover{background:var(--red);color:#fff;border-color:var(--red)}
+.hint{min-height:1.6em;color:var(--red2);font-family:"Gowun Batang",serif;margin:.6em 0 0}
+
+/* ── 카드 ── */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px;margin-top:14px}
+.card{background:#fffaf0;border:1px solid var(--line);border-radius:6px;overflow:hidden;cursor:pointer;
+  box-shadow:0 3px 0 var(--line);transition:transform .18s,box-shadow .18s;outline-offset:3px}
+.card:hover,.card:focus-visible{transform:translateY(-5px);box-shadow:0 10px 18px rgba(80,50,20,.22)}
+.card-photo{position:relative;aspect-ratio:4/5;background:var(--paper2);border-bottom:3px solid var(--red)}
+.card-photo img{width:100%;height:100%;object-fit:cover;object-position:top;filter:sepia(.35) contrast(1.02)}
+.card:hover .card-photo img{filter:sepia(.1)}
+.badge{position:absolute;top:8px;left:8px;background:var(--red);color:#fff;font-size:.72rem;padding:1px 9px;border-radius:3px}
+.badge.sample-b{position:static;display:inline-block}
+.card-body{padding:12px 14px 16px}
+.card-body h3{font-size:2.1rem;line-height:1.1;margin:.15em 0 0;color:var(--ink)}
+.yrs{margin:0;font-size:.85rem;color:var(--ink2)}
+.ttl{margin:.4em 0 0;font-size:.93rem;color:var(--ink)}
+.tag{display:inline-block;font-size:.75rem;border:1px solid var(--gold);color:#7a5a1c;padding:0 8px;border-radius:3px}
+
+/* ── 연표 ── */
+.timeline{list-style:none;margin:20px auto 0;padding:0 0 0 22px;border-left:3px solid var(--red);max-width:760px}
+.timeline li{position:relative;padding:0 0 18px 22px}
+.timeline li::before{content:"";position:absolute;left:-31px;top:8px;width:15px;height:15px;border-radius:50%;
+  background:var(--paper);border:3px solid var(--red)}
+.yr{font-family:"East Sea Dokdo",serif;font-size:1.8rem;color:var(--red2);line-height:1}
+.timeline p{margin:.1em 0 0}
+
+/* ── 가이드 ── */
+.guide-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.gcard{background:#fffaf0;border:1px solid var(--line);padding:20px;border-radius:6px;position:relative}
+.gcard .num{position:absolute;top:-14px;left:14px;background:var(--red);color:#fff;width:32px;height:32px;
+  border-radius:50%;display:grid;place-items:center;font-weight:700}
+.gcard h3{margin:.4em 0 .2em;font-family:"Gowun Batang",serif}
+.sample-box{margin-top:24px;background:#fffaf0;border-left:6px solid var(--gold);padding:14px 20px}
+.sample-box h3{margin:.2em 0;font-family:"Gowun Batang",serif}
+.muted{color:var(--ink2);font-size:.88rem}
+
+footer{background:#2b1f16;color:#d9c79b;text-align:center;padding:34px 16px;font-size:.88rem}
+.foot-t{font-size:2.2rem;margin:0;color:#fff4d6}
+
+/* ── 모달 ── */
+.modal[hidden]{display:none}
+.modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:14px}
+.modal-bg{position:absolute;inset:0;background:rgba(20,12,6,.72)}
+.modal-card{position:relative;background:var(--paper);width:min(760px,100%);max-height:92vh;overflow:auto;
+  border:3px double var(--gold);border-radius:6px;padding:24px 26px 20px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.m-close{position:absolute;top:8px;right:12px;font-size:2rem;line-height:1;background:none;border:0;cursor:pointer;color:var(--ink2)}
+.m-top{display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap}
+.m-photo{flex:0 0 190px;text-align:center}
+.m-photo img{width:190px;aspect-ratio:4/5;object-fit:cover;object-position:top;border:4px solid #fffaf0;
+  outline:1px solid var(--line);filter:sepia(.25);background:var(--paper2)}
+.m-photo small{display:block;font-size:.72rem;color:var(--ink2);margin-top:4px}
+.m-head{flex:1;min-width:200px}
+.m-head h2{font-size:4rem;line-height:1;margin:.1em 0 0;color:var(--red2)}
+.m-hanja{margin:0;color:var(--ink2)}
+.m-title{font-family:"Gowun Batang",serif;font-weight:700;font-size:1.2rem;margin:.5em 0 0}
+.m-body h3{font-family:"Gowun Batang",serif;color:var(--red2);border-bottom:1px solid var(--line);
+  margin:1.3em 0 .4em;padding-bottom:2px;font-size:1.1rem}
+.m-body p,.m-body li{margin:.3em 0}
+.m-body ul{padding-left:1.2em;margin:.2em 0}
+.m-nav{display:flex;justify-content:space-between;margin-top:20px;gap:10px}
+.m-nav button{font:inherit;background:#fffaf0;border:1px solid var(--line);padding:6px 16px;border-radius:4px;cursor:pointer}
+.m-nav button:hover{background:var(--red);color:#fff}
+@media(max-width:560px){.m-photo{flex-basis:100%}.m-photo img{width:150px}.m-head h2{font-size:3.2rem}}
+
+/* ── 추가 기능 ── */
+.search{width:100%;max-width:360px;font:inherit;padding:8px 14px;border:1px solid var(--line);border-radius:20px;background:#fffaf0;margin-bottom:10px}
+.nav-note{font:inherit;font-size:.9rem;background:var(--red);color:#fff;border:0;border-radius:20px;padding:4px 14px;cursor:pointer}
+.nav-note b{background:#fff4d6;color:var(--red2);border-radius:10px;padding:0 7px;margin-left:4px}
+.btn-line{display:inline-block;font:inherit;font-size:.9rem;padding:6px 16px;border:1px solid var(--red);color:var(--red2);
+  background:#fffaf0;border-radius:4px;text-decoration:none;cursor:pointer}
+.btn-line:hover{background:var(--red);color:#fff}
+.btn-seal.sm{margin:0;border:0;font:inherit;font-weight:700;cursor:pointer;padding:8px 20px}
+.btn-seal.on{background:#5a4a3a;box-shadow:0 4px 0 #3a2f24}
+.m-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.small{font-size:.82rem}
+.m-ev{display:grid;gap:6px}
+.m-ev button{text-align:left;font:inherit;background:#fffaf0;border:1px solid var(--line);border-radius:4px;padding:6px 12px;cursor:pointer}
+.m-ev button:hover{border-color:var(--red)}
+.m-ev b{color:var(--red2)}
+
+/* 낱말 풀이 */
+.term{border-bottom:2px dotted var(--red);cursor:help;position:relative;outline:none}
+.term:hover::after,.term:focus::after{content:attr(data-def);position:absolute;left:0;top:1.6em;z-index:5;width:220px;
+  background:#2b1f16;color:#fff4d6;font-size:.82rem;line-height:1.5;padding:8px 10px;border-radius:4px;box-shadow:0 4px 12px rgba(0,0,0,.4)}
+.gl-t{font-family:"Gowun Batang",serif;color:var(--red2);margin-top:30px}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px 20px;margin:0}
+.gloss div{border-bottom:1px dashed var(--line);padding:4px 0}
+.gloss dt{font-weight:700;color:var(--red2)}
+.gloss dd{margin:0;font-size:.92rem;color:var(--ink2)}
+.sample-box.tip{border-left-color:var(--red)}
+
+/* 사건 */
+.events{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.ev{background:#fffaf0;border:1px solid var(--line);border-top:4px solid var(--red);border-radius:6px;padding:14px 16px}
+.ev .yr{display:block}
+.ev h3{margin:.1em 0 .3em;font-family:"Gowun Batang",serif}
+.ev p{margin:.3em 0;font-size:.95rem}
+.ev .who{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.who button{font:inherit;font-size:.82rem;padding:2px 10px;border:1px solid var(--gold);background:#f6ecd4;border-radius:12px;cursor:pointer}
+.who button:hover{background:var(--red);color:#fff}
+
+/* 지도 */
+.mapwrap{background:#e6d5ae;border:2px solid var(--gold);border-radius:6px;padding:6px;max-width:760px}
+#mapsvg{width:100%;height:auto;display:block}
+#mapsvg .pt{cursor:pointer}
+#mapsvg .pt circle{fill:var(--red);stroke:#fff4d6;stroke-width:2.5}
+#mapsvg .pt:hover circle,#mapsvg .pt.on circle{fill:#2b1f16;r:11}
+#mapsvg text{font-family:"Noto Sans KR",sans-serif;font-size:13px;font-weight:700;fill:#2a211a;paint-order:stroke;stroke:#f3ead6;stroke-width:3px}
+.map-info{max-width:760px;margin-top:12px;background:#fffaf0;border-left:6px solid var(--gold);padding:10px 16px;min-height:3em}
+
+/* 퀴즈 */
+.q{background:#fffaf0;border:1px solid var(--line);border-radius:6px;padding:14px 18px;margin-bottom:14px;max-width:760px}
+.q p{margin:0 0 8px;font-weight:700}
+.q .opts{display:flex;flex-wrap:wrap;gap:8px}
+.q .opts button{font:inherit;padding:5px 14px;border:1px solid var(--line);background:#fff;border-radius:4px;cursor:pointer}
+.q .opts button:hover{border-color:var(--red)}
+.q .opts button.ok{background:#2f6b3a;color:#fff;border-color:#2f6b3a}
+.q .opts button.no{background:#9b2d20;color:#fff}
+.q-score{font-family:"Gowun Batang",serif;font-weight:700;font-size:1.1rem}
+
+/* 조사 노트 */
+.n-h{font-size:3rem;margin:0;color:var(--red2)}
+.f-l{display:block;margin:12px 0;font-weight:700;font-size:.95rem}
+.f-l input,.f-l textarea{display:block;width:100%;font:inherit;font-weight:400;padding:8px 10px;margin-top:4px;
+  border:1px solid var(--line);border-radius:4px;background:#fffaf0}
+.n-item{border:1px solid var(--line);background:#fffaf0;border-radius:6px;padding:10px 14px;margin:10px 0}
+.n-item h4{margin:0;display:flex;justify-content:space-between;align-items:center;font-family:"Gowun Batang",serif}
+.n-item h4 button{font:inherit;font-size:.8rem;border:0;background:none;color:var(--red);cursor:pointer;text-decoration:underline}
+.n-item details{font-size:.88rem;color:var(--ink2);margin-top:6px}
+
+@media print{
+  body *{visibility:hidden}
+  #notes,#notes *{visibility:visible}
+  #notes{position:absolute;inset:0;display:block}
+  #notes .modal-bg,.m-close,.m-actions,.n-item button,.n-item details{display:none!important}
+  .modal-card{box-shadow:none;border:0;max-height:none}
+}
+
+.vid a{display:flex;gap:12px;align-items:center;background:#2b1f16;color:#fff4d6;text-decoration:none;border-radius:6px;padding:10px 14px;margin:6px 0 12px}
+.vid a:hover{background:var(--red2)}
+.vid .play{background:var(--red);border-radius:50%;width:38px;height:38px;flex:none;display:grid;place-items:center}
+.vid b{display:block;font-size:.95rem;line-height:1.4}
+.vid small{color:#d9c79b}
+
+/* ── 탭 ── */
+.topnav .tab{font:inherit;font-weight:500;background:none;border:0;color:var(--ink);padding:6px 16px;border-radius:20px;cursor:pointer}
+.topnav .tab:hover{background:rgba(155,45,32,.15)}
+.topnav .tab.on{background:var(--red);color:#fff}
+.panel[hidden]{display:none}
+#tabs-top{scroll-margin-top:0}
+.topnav{scroll-margin-top:0}
+.land{fill:#f6ecd4;stroke:#a88c5a;stroke-width:.8;stroke-linejoin:round}
+.land.kr{fill:#ead3a0;stroke:#7a5a1c;stroke-width:1.2}
+#mapsvg .cn{font-size:15px;fill:#8a7550;stroke:none;font-weight:500;pointer-events:none}
+#mapsvg{background:#cfe0e2}
