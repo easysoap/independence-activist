@@ -61,7 +61,7 @@ const HEROES = [
     events: "청산리 대첩(1920), 북로군정서, 신민부",
     meaning: "무장 독립군이 일본 정규군과 맞서 큰 승리를 거둔 대표적 전투로, 독립군의 사기를 크게 높였습니다.",
     place: "청산리 항일대첩 기념비, 김좌진 장군 생가(충남 홍성)",
-    photoCredit: "위키미디어 공용"
+    photoCredit: "사용자 제공"
   },
   {
     id: "yoon-bonggil", name: "윤봉길", hanja: "尹奉吉", years: "1908 ~ 1932",
@@ -158,7 +158,7 @@ const HEROES = [
     events: "을사늑약(1905), 헤이그 특사 파견(1907)",
     meaning: "일본의 강제 침략이 부당함을 국제 사회에 직접 알리려 한 외교 노력이었습니다.",
     place: "헤이그 이준 열사 기념관(네덜란드)",
-    photoCredit: "위키미디어 공용"
+    photoCredit: "사용자 제공"
   },
   {
     id: "shin-doltseok", name: "신돌석", hanja: "申乭石", years: "1878 ~ 1908",
@@ -173,7 +173,7 @@ const HEROES = [
     events: "을사늑약, 을사의병",
     meaning: "양반이 아닌 평민도 나라를 지키는 데 앞장섰음을 보여 주는 의병장입니다.",
     place: "신돌석 장군 생가(경북 영덕)",
-    photoCredit: "위키미디어 공용"
+    photoCredit: "사용자 제공"
   },
   {
     id: "nam-jahyeon", name: "남자현", hanja: "南慈賢", years: "1872 ~ 1933",
@@ -191,40 +191,86 @@ const HEROES = [
     photoCredit: "위키미디어 공용"
   },
   {
-    id: "yoon-dongju", name: "윤동주", hanja: "尹東柱", years: "1917 ~ 1945",
-    sample: false, category: "문학·저항",
-    title: "시로 저항한 청년",
-    summary: "일제강점기 말기에 우리말로 시를 쓴 시인으로, 독립운동 혐의로 붙잡혀 감옥에서 숨졌습니다.",
+    id: "kim-maria", name: "김마리아", hanja: "金瑪利亞", years: "1892 ~ 1944",
+    sample: false, category: "여성·교육",
+    title: "여성들을 모아 독립운동을 이끈 교육자",
+    summary: "교사이자 독립운동가로, 3·1운동 즈음 여성들의 독립운동 단체를 이끌다 붙잡혀 모진 고문을 받았습니다.",
     efforts: [
-      "「서시」「별 헤는 밤」 등 우리말로 시를 썼습니다.",
-      "일본 유학 중이던 1943년 독립운동 혐의로 붙잡혔습니다.",
-      "후쿠오카 형무소에서 1945년 2월 광복을 반년 앞두고 숨졌습니다.",
-      "시집 『하늘과 바람과 별과 시』는 광복 뒤에 출간되었습니다."
+      "일본 도쿄에서 유학하며 유학생들의 독립 선언(2·8 독립 선언)에 함께했습니다.",
+      "국내로 돌아와 3·1운동을 준비하고 여성 독립운동 단체(대한애국부인회)를 이끌었습니다.",
+      "일제에 붙잡혀 심한 고문을 받았고, 그 후유증으로 평생 고생했습니다.",
+      "이후 미국에서 공부하며 독립운동을 이어 갔고, 1944년 세상을 떠났습니다."
     ],
-    events: "일제의 민족 말살 정책 시기, 문학을 통한 저항",
-    meaning: "우리말과 글을 지키는 것 또한 나라를 지키는 길이었음을 보여 줍니다.",
-    place: "윤동주문학관(서울 종로)",
-    photoCredit: "위키미디어 공용"
-  },
-  {
-    id: "choi-jaehyeong", name: "최재형", hanja: "崔在亨", years: "1860 ~ 1920",
-    sample: false, category: "자금·후원",
-    title: "독립운동의 든든한 후원자",
-    summary: "러시아 연해주에서 번 재산으로 학교를 세우고 의병과 독립운동가를 도운 인물입니다.",
-    efforts: [
-      "러시아 연해주에서 사업으로 성공해 한인 사회의 지도자가 되었습니다.",
-      "학교를 세워 한인 아이들을 가르쳤습니다.",
-      "의병 부대와 안중근 등 독립운동가를 경제적으로 도왔습니다.",
-      "1920년 일본군에 붙잡혀 숨졌습니다."
-    ],
-    events: "연해주 한인 사회, 의병 후원",
-    meaning: "돈과 힘으로 독립운동을 뒷받침하는 일도 큰 애국이었음을 보여 줍니다.",
+    events: "2·8 독립 선언(1919), 3·1운동, 대한애국부인회",
+    meaning: "여성들도 조직을 만들어 독립운동의 한 축을 맡았음을 보여 주는 대표적 인물입니다.",
     place: "-",
-    photoCredit: "위키미디어 공용"
-  }
+    photoCredit: "사용자 제공"
+  },
 ];
 
 // 분류별 설명 (필터 버튼에 사용)
+const EVENTS = [
+  { id:"e1905", year:"1905", name:"을사늑약", people:["shin-doltseok","lee-jun"],
+    what:"일제가 대한제국의 외교권을 강제로 빼앗은 조약입니다.",
+    meaning:"나라의 주권이 크게 흔들렸고, 이에 맞서 의병이 일어나고 외교 활동이 시작되었습니다." },
+  { id:"e1907", year:"1907", name:"헤이그 특사 파견", people:["lee-jun"],
+    what:"고종 황제가 네덜란드 헤이그 만국평화회의에 특사를 보내 을사늑약이 무효임을 알리려 했습니다.",
+    meaning:"일제의 침략을 국제 사회에 직접 알리려 한 외교 노력입니다." },
+  { id:"e1909", year:"1909", name:"하얼빈 의거", people:["ahn-junggeun"],
+    what:"안중근이 하얼빈역에서 이토 히로부미를 처단한 사건입니다.",
+    meaning:"한국 독립의 의지를 세계에 알렸고, 안중근은 재판에서 동양 평화를 주장했습니다." },
+  { id:"e1911", year:"1911", name:"신흥강습소 설립", people:["lee-hoeyoung"],
+    what:"이회영 형제가 만주에 세운 학교로, 훗날 신흥무관학교로 발전해 독립군 간부를 길렀습니다.",
+    meaning:"해외에서 독립군을 키우는 기지가 만들어졌습니다." },
+  { id:"e1919a", year:"1919", name:"3·1운동", people:["yoo-gwansun","nam-jahyeon","kim-maria"],
+    what:"전국 곳곳에서 온 국민이 만세를 부르며 독립을 외친 평화적 시위입니다.",
+    meaning:"우리 민족의 독립 의지를 세계에 알렸고, 대한민국 임시정부가 세워지는 계기가 되었습니다." },
+  { id:"e1919b", year:"1919", name:"대한민국 임시정부 수립", people:["kim-gu","ahn-changho"],
+    what:"상하이에서 우리 정부의 역할을 하는 임시정부가 세워졌습니다.",
+    meaning:"나라 밖에서 독립운동을 이끄는 중심 기관이 되었습니다." },
+  { id:"e1920", year:"1920", name:"봉오동 전투·청산리 대첩", people:["hong-beomdo","kim-jwajin"],
+    what:"만주에서 독립군이 일본군과 싸워 크게 이긴 전투들입니다.",
+    meaning:"독립군이 일본군을 이길 수 있다는 자신감을 심어 주었습니다." },
+  { id:"e1932a", year:"1932", name:"이봉창 도쿄 의거", people:["lee-bongchang","kim-gu"],
+    what:"한인애국단 이봉창이 도쿄에서 일왕의 행렬에 수류탄을 던진 사건입니다.",
+    meaning:"성공하지는 못했지만 한국인의 독립 의지가 세상에 알려졌습니다." },
+  { id:"e1932b", year:"1932", name:"윤봉길 훙커우 공원 의거", people:["yoon-bonggil","kim-gu"],
+    what:"윤봉길이 상하이 훙커우 공원의 일본군 행사장에 폭탄을 던진 사건입니다.",
+    meaning:"이후 중국 정부가 임시정부를 적극 돕게 되었습니다." }
+];
+
+// 어려운 낱말 풀이 (설명 글에서 자동으로 눌러 볼 수 있게 표시됨)
+const GLOSSARY = {
+  "을사늑약": "1905년 일제가 우리나라의 외교권을 강제로 빼앗은 조약",
+  "순국": "나라를 위해 목숨을 바침",
+  "처단": "나쁜 일을 한 사람을 벌하여 없앰",
+  "의병": "나라가 위태로울 때 백성이 스스로 일어나 만든 군대",
+  "독립군": "나라의 독립을 되찾기 위해 일본군과 싸운 군대",
+  "한인애국단": "1931년 김구가 만든 독립운동 단체",
+  "임시정부": "나라가 독립하기 전, 나라 밖에서 세운 우리 정부",
+  "신민회": "1907년 만든 비밀 독립운동 단체",
+  "계몽": "배우지 못한 사람들을 가르쳐 깨우침",
+  "형무소": "죄를 지은 사람을 가두는 곳(감옥). 일제는 독립운동가를 이곳에 가두었음",
+  "의거": "옳은 일을 위해 용기를 내어 일으킨 행동",
+  "대첩": "크게 이긴 싸움",
+  "단지동맹": "손가락을 잘라 맹세하는 것으로 독립 의지를 다짐한 모임",
+  "수류탄": "손으로 던지는 작은 폭탄",
+  "특사": "특별한 임무를 맡아 보내는 사람"
+};
+
+// 활동 지역 지도 (위도·경도는 대략적인 값)
+const PLACES = [
+  { name:"서울", lon:127.0, lat:37.5, note:"서대문형무소 · 3·1운동", people:["yoo-gwansun"] },
+  { name:"평양", lon:125.7, lat:39.0, note:"대성학교", people:["ahn-changho"] },
+  { name:"상하이", lon:121.5, lat:31.2, note:"임시정부 · 훙커우 공원", people:["kim-gu","yoon-bonggil","lee-bongchang","ahn-changho"] },
+  { name:"하얼빈", lon:126.6, lat:45.8, note:"하얼빈 의거", people:["ahn-junggeun"] },
+  { name:"뤼순·다롄", lab:[-12,5,"end"], lon:121.4, lat:38.9, note:"감옥에서 순국", people:["ahn-junggeun","lee-hoeyoung"] },
+  { name:"청산리·봉오동", lab:[10,24,"start"], lon:129.5, lat:42.6, note:"독립군의 승리", people:["kim-jwajin","hong-beomdo"] },
+  { name:"서간도", lab:[-12,5,"end"], lon:125.5, lat:42.4, note:"신흥강습소", people:["lee-hoeyoung","nam-jahyeon"] },
+  { name:"연해주", lon:131.9, lat:43.1, note:"안중근의 의병 활동 · 단지동맹", people:["ahn-junggeun"] },
+  { name:"도쿄", lon:139.7, lat:35.7, note:"이봉창 의거 · 2·8 독립 선언", people:["lee-bongchang","kim-maria"] },
+];
+
 const CATEGORY_HINT = {
   "만세운동": "온 국민이 함께한 평화적 저항",
   "의열투쟁": "목숨을 걸고 일제 요인을 처단",
@@ -232,7 +278,23 @@ const CATEGORY_HINT = {
   "의병": "나라가 위태로울 때 일어선 백성",
   "임시정부": "나라 밖에서 이어 간 우리 정부",
   "교육·계몽": "힘을 기르는 것도 독립운동",
-  "외교활동": "세계에 일제의 부당함을 알림",
-  "문학·저항": "글과 말로 지킨 민족 정신",
-  "자금·후원": "뒤에서 독립운동을 떠받침"
+  "여성·교육": "여성과 어린이를 위한 독립운동",
+  "외교활동": "세계에 일제의 부당함을 알림"
+  };
+
+// 인물별 추천 영상 (유튜브). 길이는 확인 당시 기준입니다. 영상이 사라졌거나 바꾸고 싶으면 id(주소의 v= 뒤 글자)를 고치세요.
+const VIDEOS = {
+  "yoo-gwansun": { id: "wB11obfJF5I", len: "3:31", title: "유관순 (위인동화)", channel: "깨비키즈" },
+  "lee-bongchang": { id: "eveI3y85nZw", len: "2:59", title: "이봉창", channel: "국가보훈부" },
+  "ahn-junggeun": { id: "ZXrVx81QKAU", len: "4:34", title: "안중근 (상) 위인전", channel: "깨비키즈" },
+  "kim-jwajin": { id: "wbFyYQRhFlg", len: "3:38", title: "청산리 전투를 이끈 김좌진 장군의 생가를 찾아서", channel: "독립기념관" },
+  "yoon-bonggil": { id: "i6DWmEzFOU0", len: "4:51", title: "윤봉길", channel: "국가보훈부" },
+  "kim-gu": { id: "_kVg2CXPle0", len: "5:10", title: "김구와 대한민국 독립운동", channel: "깨비키즈" },
+  "hong-beomdo": { id: "kMPhDSst0ZY", len: "4:35", title: "홍범도", channel: "국가보훈부" },
+  "ahn-changho": { id: "gggOOXcOijw", len: "4:41", title: "도산 안창호 이야기 12화 – 이토 히로부미와의 면담", channel: "도산아카데미" },
+  "lee-hoeyoung": { id: "dBlcbYQA1hc", len: "4:43", title: "독립을 위해 금수저를 던져버린 이회영과 형제들", channel: "tvN STORY 티비엔 스토리" },
+  "lee-jun": { id: "SDw8QxP4Xb8", len: "3:35", title: "이준", channel: "국가보훈부" },
+  "shin-doltseok": { id: "d_l7KbEHo0Y", len: "3:43", title: "신돌석", channel: "국가보훈부" },
+  "nam-jahyeon": { id: "NpImMJET8x4", len: "4:10", title: "남자현", channel: "국가보훈부" },
+  "kim-maria": { id: "htxiATi1RZk", len: "4:33", title: "여성독립운동가들 2. 김마리아", channel: "KBS 히스토리" },
 };
